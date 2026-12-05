@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "evidencerank"
+version = "0.1.0"
+description = "Reproducible supervised reranker training and CPU quantization experiments"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6,<3", "transformers>=4.48,<5", "onnx>=1.17,<2", "onnxruntime>=1.20,<2", "numpy>=1.26,<3", "safetensors>=0.5"]
+[tool.setuptools.packages.find]
+include = ["evidencerank*"]

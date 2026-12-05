@@ -1,0 +1,15 @@
+{
+  "fp32_bytes": 17586275,
+  "int8_bytes": 4486710,
+  "size_reduction_fraction": 0.7448743409277974,
+  "fp32_sha256": "3b9ecfc964fe9bf3ae6db5edba2803ba551624d8f9febe5a4418fde3270a125e",
+  "int8_sha256": "ec5989b74985f5a522f784b4a20d39711eef82a6f4265eff0d3544cfa0251cf5",
+  "pytorch_vs_onnx_max_abs_logit_error": 5.632638931274414e-06,
+  "fp32_vs_int8_smoke_max_abs_logit_error": 0.054215431213378906,
+  "quantized_ops": [
+    "MatMul",
+    "Gather"
+  ],
+  "provider": "CPUExecutionProvider",
+  "notes": "int8 weight storage with dynamic activation quantization for supported MatMul; CPU only"
+}

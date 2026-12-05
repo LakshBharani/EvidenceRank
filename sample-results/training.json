@@ -1,0 +1,39 @@
+{
+  "model": "cross-encoder/ms-marco-TinyBERT-L2-v2",
+  "model_revision": "81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc",
+  "parameter_count": 4386049,
+  "training_pairs": 2989,
+  "training_queries": 725,
+  "validation_queries": 80,
+  "device": "mps",
+  "epochs": 2,
+  "history": [
+    {
+      "epoch": 1,
+      "mean_training_bce": 0.8992893529321168
+    },
+    {
+      "epoch": 2,
+      "mean_training_bce": 0.5712370474468549
+    }
+  ],
+  "parameter_l2_delta": 0.710468586804704,
+  "initial_state_sha256": "1e72f0d4bc0701e3dba8be43f89dc5cb37e9509169fd8e3453bd3af1d6da7e89",
+  "final_state_sha256": "8beb08f6491240e1b13df299d4fa711fe019667bbc670b2a8c6aa5307b2d4963",
+  "training_seconds": 8.48213899997063,
+  "hardware": {
+    "machine": "arm64",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "processor": "arm"
+  },
+  "versions": {
+    "python": "3.12.13",
+    "torch": "2.15.0",
+    "transformers": "4.57.6",
+    "numpy": "2.5.5",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "safetensors": "0.8.0"
+  },
+  "checkpoint_policy": "fixed final epoch; no test-based selection"
+}

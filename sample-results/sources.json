@@ -1,0 +1,12 @@
+{
+  "archive_url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+  "archive_sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165",
+  "model": "cross-encoder/ms-marco-TinyBERT-L2-v2",
+  "model_revision": "81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc",
+  "licenses": {
+    "code": "MIT",
+    "pretrained_model": "Apache-2.0",
+    "scifact_claims_annotations": "CC-BY-4.0",
+    "scifact_abstracts": "ODC-By-1.0"
+  }
+}
